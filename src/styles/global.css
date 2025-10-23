@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4e80e6;
+  --color-secondary: #e8dee5;
+  --font-primary: "IBM Plex Mono", sans-serif;
+  --font-secondary: "IBM Plex Sans", sans-serif;
+}
